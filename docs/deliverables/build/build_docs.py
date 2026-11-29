@@ -8,7 +8,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 DOCS = HERE.parent
-REPO = HERE.parents[2]
+REPO = DOCS.parent / "sankalp-pilot"
 sys.path.insert(0, str(REPO)); sys.path.insert(0, str(HERE))
 os.chdir(REPO)
 
@@ -305,10 +305,11 @@ def runbook():
 
 def evidence():
     E = json.load(open(REPO / "analysis" / "evidence_map.json", encoding="utf-8"))
-    rows = [[r["slides"], r["number"], r["shown"], r["source"], r["script"]] for r in E["rows"]]
-    ok = sum(r["ok"] for r in E["rows"])
-    d = Doc("Evidence Appendix", f"Every calculated number on the 12 slides, traced to its file and method: {ok} of {len(rows)} reproduce", "SNK-EA-01", owner="FDE team", base_size=8, margins_cm=1.1)
-    d.table(["Slide", "Number", "Value", "File and filter", "Script"], rows, widths_cm=[1.5, 5.6, 3.5, 5.8, 2.4], size=5.7)
+    key = lambda r: (r["slides"] == "Discovery note", int("".join(ch for ch in r["slides"].split(",")[0] if ch.isdigit()) or 99))
+    rows = [[r["slides"], r["number"], r["shown"], r["source"], r["script"]] for r in sorted(E["rows"], key=key)]
+    ok = sum(r["ok"] for r in E["rows"]); on_deck = sum(r["slides"] != "Discovery note" for r in E["rows"])
+    d = Doc("Evidence Appendix", f"Every calculated number in the 12-slide deck ({on_deck}) and the Discovery note, traced to its file and method: {ok} of {len(rows)} reproduce", "SNK-EA-01", owner="FDE team", base_size=8, margins_cm=0.9)
+    d.table(["Where", "Number", "Value", "File and filter", "Script"], rows, widths_cm=[1.5, 5.6, 3.5, 5.8, 2.4], size=5.7)
     S = F["P3_rebalance"]["sensitivity_inr_per_year"]
     d.p(f"**The 50% assumption:** the extract cannot separate a new order from a re-order after a cancellation. Sales protected a year: {CR(S['10'])} at 10% real demand, {CR(S['25'])} at 25%, **{CR(S['50'])} at 50%**, {CR(S['75'])} at 75%, {CR(S['100'])} at 100% (capped by surplus stock).", size=6.5)
     d.p("**Re-run:** python -m analysis.19_evidence_map recomputes every row and fails on any mismatch. Scripts are in sankalp-pilot/analysis/. L12M = Oct 25–Sep 26. "

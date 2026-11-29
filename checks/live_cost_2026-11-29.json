@@ -1,0 +1,11 @@
+{
+ "measured_on": "2026-11-29",
+ "where": "https://sankalp-pilot-five.vercel.app, all 20 check-set records, model openai/gpt-4o-mini",
+ "records": 20, "decisions_correct": 20, "model_calls": 37,
+ "tokens_in": 28291, "tokens_out": 3663, "openrouter_usd": 0.006386,
+ "per_email": {"calls": 2, "tokens_in": 1528, "tokens_out": 202},
+ "per_register_claim": {"calls": 1, "tokens_in": 841, "tokens_out": 100},
+ "median_seconds_per_record": 4.7,
+ "usd_inr_fbil": 93.35, "usd_inr_date": "2026-11-19",
+ "claims_per_month": 375, "claims_per_month_source": "interview notes: about 4,000-4,500 claim lines a year"
+}

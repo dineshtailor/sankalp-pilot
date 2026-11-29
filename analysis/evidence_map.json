@@ -1,7 +1,7 @@
 {
  "rows": [
   {
-   "slides": "2, 3",
+   "slides": "Discovery note",
    "number": "Fill rate Q1 FY27",
    "shown": "88.0%",
    "recomputed": "88.0%",
@@ -10,7 +10,7 @@
    "script": "01_reconcile"
   },
   {
-   "slides": "3",
+   "slides": "Discovery note",
    "number": "Fill rate Q1 FY25 → Q2 FY27",
    "shown": "99% → 83%",
    "recomputed": "99% → 83%",
@@ -19,7 +19,7 @@
    "script": "01_reconcile"
   },
   {
-   "slides": "3",
+   "slides": "Discovery note",
    "number": "Fill rate Q1 FY26 (QBR: 99.5%)",
    "shown": "95.5%",
    "recomputed": "95.5%",
@@ -28,7 +28,7 @@
    "script": "01_reconcile"
   },
   {
-   "slides": "3",
+   "slides": "5 notes",
    "number": "Partly filled lines since FY26",
    "shown": "96–97%",
    "recomputed": "96–97%",
@@ -37,7 +37,7 @@
    "script": "02_fillrate_defs"
   },
   {
-   "slides": "3",
+   "slides": "Discovery note",
    "number": "Claims % of primary, Q2 FY25 → Q2 FY27",
    "shown": "0.64% → 3.3%",
    "recomputed": "0.64% → 3.3%",
@@ -46,7 +46,7 @@
    "script": "01_reconcile"
   },
   {
-   "slides": "3",
+   "slides": "Discovery note",
    "number": "FOC % of primary, Q3 FY25",
    "shown": "4.95%",
    "recomputed": "4.95%",
@@ -55,7 +55,7 @@
    "script": "01_reconcile"
   },
   {
-   "slides": "3, 12",
+   "slides": "12",
    "number": "Sales rows, raw → clean",
    "shown": "93,809 → 93,063",
    "recomputed": "93,809 → 93,063",
@@ -64,7 +64,7 @@
    "script": "00_sanity"
   },
   {
-   "slides": "3, 12",
+   "slides": "12",
    "number": "Claim rows, raw → clean",
    "shown": "4,526 → 4,503",
    "recomputed": "4,526 → 4,503",
@@ -74,6 +74,33 @@
   },
   {
    "slides": "2",
+   "number": "SKUs; C&F agents; stockists",
+   "shown": "36; 6; 156",
+   "recomputed": "36; 6; 156",
+   "ok": true,
+   "source": "sku_master, primary_sales, stockist_master",
+   "script": "00_sanity"
+  },
+  {
+   "slides": "2",
+   "number": "Primary sales a year (PTS)",
+   "shown": "₹201 cr",
+   "recomputed": "₹201 cr",
+   "ok": true,
+   "source": "primary_sales L12M, invoiced × PTS",
+   "script": "01_reconcile"
+  },
+  {
+   "slides": "3",
+   "number": "Duplicate rows removed",
+   "shown": "746",
+   "recomputed": "746",
+   "ok": true,
+   "source": "primary_sales exact + after-format duplicates",
+   "script": "00_sanity"
+  },
+  {
+   "slides": "Discovery note",
    "number": "Expiry claims logged, L12M",
    "shown": "₹5.46 cr",
    "recomputed": "₹5.46 cr",
@@ -82,7 +109,7 @@
    "script": "07_sizing"
   },
   {
-   "slides": "2",
+   "slides": "Discovery note",
    "number": "Expiry claims % of primary",
    "shown": "2.7%",
    "recomputed": "2.7%",
@@ -91,7 +118,7 @@
    "script": "07_sizing"
   },
   {
-   "slides": "2",
+   "slides": "Discovery note",
    "number": "Scheme SKUs",
    "shown": "15",
    "recomputed": "15",
@@ -100,7 +127,7 @@
    "script": "05_supply"
   },
   {
-   "slides": "2",
+   "slides": "5",
    "number": "Scheme SKUs' share of primary",
    "shown": "61%",
    "recomputed": "61%",
@@ -109,7 +136,7 @@
    "script": "05_supply"
   },
   {
-   "slides": "2, 4",
+   "slides": "4, 5",
    "number": "Scheme SKUs' share of expiry claims",
    "shown": "95%",
    "recomputed": "95%",
@@ -118,7 +145,7 @@
    "script": "05_supply"
   },
   {
-   "slides": "4",
+   "slides": "Discovery note",
    "number": "Claim-back, scheme vs without",
    "shown": "3–9% vs 1–8%",
    "recomputed": "3–9% vs 1–8%",
@@ -127,7 +154,7 @@
    "script": "11_scheme_sku"
   },
   {
-   "slides": "5, 9",
+   "slides": "11",
    "number": "SKUs recommended DROP",
    "shown": "8",
    "recomputed": "8",
@@ -136,7 +163,7 @@
    "script": "12_modules"
   },
   {
-   "slides": "4, 5",
+   "slides": "Discovery note",
    "number": "FOC below 1.5× minimum, L12M",
    "shown": "₹1.05 cr",
    "recomputed": "₹1.05 cr",
@@ -145,7 +172,7 @@
    "script": "18_voice_followups"
   },
   {
-   "slides": "5",
+   "slides": "Discovery note",
    "number": "Month 1 share of quarter, FY26",
    "shown": "23%",
    "recomputed": "23%",
@@ -154,7 +181,7 @@
    "script": "19_evidence_map"
   },
   {
-   "slides": "7",
+   "slides": "Discovery note",
    "number": "Quarter billed in 9-day window, since Q3 FY25",
    "shown": "25–34%",
    "recomputed": "25–34%",
@@ -163,7 +190,7 @@
    "script": "05_supply"
   },
   {
-   "slides": "2, 4",
+   "slides": "5",
    "number": "Lucknow cover, 30-Sep-26",
    "shown": "0.24 months",
    "recomputed": "0.24 months",
@@ -172,7 +199,7 @@
    "script": "05_supply"
   },
   {
-   "slides": "2",
+   "slides": "5",
    "number": "Lucknow SKUs at zero",
    "shown": "23",
    "recomputed": "23",
@@ -181,7 +208,7 @@
    "script": "05_supply"
   },
   {
-   "slides": "2, 4",
+   "slides": "2",
    "number": "Kolkata cover Apr–Sep; 30-Sep",
    "shown": "3.5–6.5; 3.8",
    "recomputed": "3.5–6.5; 3.8",
@@ -190,7 +217,7 @@
    "script": "05_supply"
   },
   {
-   "slides": "4, 6",
+   "slides": "Discovery note",
    "number": "Lucknow demand share, FY25 → H1 FY27",
    "shown": "15.3 → 20.8%",
    "recomputed": "15.3 → 20.8%",
@@ -199,7 +226,7 @@
    "script": "05_supply"
   },
   {
-   "slides": "6",
+   "slides": "Discovery note",
    "number": "Kolkata demand share, FY25 → H1 FY27",
    "shown": "17.8 → 13.3%",
    "recomputed": "17.8 → 13.3%",
@@ -208,7 +235,7 @@
    "script": "05_supply"
   },
   {
-   "slides": "6",
+   "slides": "Discovery note",
    "number": "New UP stockists",
    "shown": "6",
    "recomputed": "6",
@@ -217,7 +244,7 @@
    "script": "17_voice_tests"
   },
   {
-   "slides": "6, 9",
+   "slides": "Discovery note",
    "number": "Return-to-CDC moves; value",
    "shown": "26; ₹79.5 lakh",
    "recomputed": "26; ₹79.5 lakh",
@@ -226,7 +253,7 @@
    "script": "12_modules"
   },
   {
-   "slides": "1, 2, 4, 10",
+   "slides": "2, 5, 9, 11",
    "number": "Revenue protected a year (50% assumption)",
    "shown": "₹5.19 cr",
    "recomputed": "₹5.19 cr",
@@ -235,7 +262,7 @@
    "script": "08_rebalance"
   },
   {
-   "slides": "4",
+   "slides": "Discovery note",
    "number": "Newer-batch packs, Kolkata vs others, Mar–Sep",
    "shown": "64–79% vs 10–56%",
    "recomputed": "64–79% vs 10–56%",
@@ -244,7 +271,7 @@
    "script": "06_fefo_risk"
   },
   {
-   "slides": "4, 6, 10",
+   "slides": "3, 4, 5",
    "number": "Stranded lots; value",
    "shown": "7; ₹11.8 lakh",
    "recomputed": "7; ₹11.8 lakh",
@@ -253,7 +280,7 @@
    "script": "18_voice_followups"
   },
   {
-   "slides": "4, 6",
+   "slides": "Discovery note",
    "number": "Cardio and Pain share of stranded",
    "shown": "92%",
    "recomputed": "92%",
@@ -262,7 +289,7 @@
    "script": "18_voice_followups"
   },
   {
-   "slides": "6",
+   "slides": "Discovery note",
    "number": "First stranded lot blocked",
    "shown": "1 Mar 2027",
    "recomputed": "1 Mar 2027",
@@ -271,7 +298,7 @@
    "script": "18_voice_followups"
   },
   {
-   "slides": "2, 4",
+   "slides": "Discovery note",
    "number": "Repeat / late / over-quantity claims",
    "shown": "58 / 41 / 21",
    "recomputed": "58 / 41 / 21",
@@ -280,7 +307,7 @@
    "script": "03_claims"
   },
   {
-   "slides": "4",
+   "slides": "3, 11",
    "number": "Unique failing claims",
    "shown": "109",
    "recomputed": "109",
@@ -289,7 +316,7 @@
    "script": "07_sizing"
   },
   {
-   "slides": "11",
+   "slides": "Discovery note",
    "number": "Repeat claims already credited",
    "shown": "46",
    "recomputed": "46",
@@ -298,7 +325,7 @@
    "script": "07_sizing"
   },
   {
-   "slides": "4",
+   "slides": "Discovery note",
    "number": "Repeat claims with no invoice ref",
    "shown": "55%",
    "recomputed": "55%",
@@ -307,7 +334,7 @@
    "script": "17_voice_tests"
   },
   {
-   "slides": "4, 10",
+   "slides": "5, 11",
    "number": "Stop bad claims",
    "shown": "₹21.1 lakh",
    "recomputed": "₹21.1 lakh",
@@ -316,7 +343,7 @@
    "script": "07_sizing"
   },
   {
-   "slides": "4",
+   "slides": "Discovery note",
    "number": "Pending claims; value",
    "shown": "360; ₹95.9 lakh",
    "recomputed": "360; ₹95.9 lakh",
@@ -325,7 +352,7 @@
    "script": "07_sizing"
   },
   {
-   "slides": "4",
+   "slides": "Discovery note",
    "number": "Claim-to-CN days, L12M mean",
    "shown": "45",
    "recomputed": "45",
@@ -334,7 +361,7 @@
    "script": "07_sizing"
   },
   {
-   "slides": "4",
+   "slides": "3",
    "number": "Breakage a year; % of primary",
    "shown": "₹3.5 lakh; 0.018%",
    "recomputed": "₹3.5 lakh; 0.018%",
@@ -343,7 +370,7 @@
    "script": "07_sizing"
   },
   {
-   "slides": "10",
+   "slides": "11",
    "number": "Excess returns, net of bad claims",
    "shown": "₹80.9 lakh",
    "recomputed": "₹80.9 lakh",
@@ -352,7 +379,7 @@
    "script": "19_evidence_map"
   },
   {
-   "slides": "10",
+   "slides": "9, 11",
    "number": "FOC above the 3% cap",
    "shown": "₹68.3 lakh",
    "recomputed": "₹68.3 lakh",
@@ -361,7 +388,7 @@
    "script": "07_sizing"
   },
   {
-   "slides": "4",
+   "slides": "5",
    "number": "Scheme saving; upper limit",
    "shown": "₹1.49 cr; ₹4.75 cr",
    "recomputed": "₹1.49 cr; ₹4.75 cr",
@@ -370,7 +397,7 @@
    "script": "19_evidence_map"
   },
   {
-   "slides": "1, 2, 10",
+   "slides": "2, 9, 11",
    "number": "Total saved a year",
    "shown": "₹1.70 cr",
    "recomputed": "₹1.70 cr",
@@ -379,7 +406,7 @@
    "script": "19_evidence_map"
   },
   {
-   "slides": "1, 2, 10",
+   "slides": "9, 11",
    "number": "Of which refunds; free goods at PTS",
    "shown": "₹1.02 cr; ₹68.3 lakh",
    "recomputed": "₹1.02 cr; ₹68.3 lakh",
@@ -388,7 +415,7 @@
    "script": "19_evidence_map"
   },
   {
-   "slides": "10",
+   "slides": "11",
    "number": "Example: repeat claim value",
    "shown": "₹26,846",
    "recomputed": "₹26,846",
@@ -397,7 +424,7 @@
    "script": "19_evidence_map"
   },
   {
-   "slides": "10",
+   "slides": "Discovery note",
    "number": "Example: late claim",
    "shown": "112 days; ₹10,333",
    "recomputed": "112 days; ₹10,333",
@@ -406,7 +433,7 @@
    "script": "19_evidence_map"
   },
   {
-   "slides": "10",
+   "slides": "11",
    "number": "Example: PFL1302 claim-back",
    "shown": "6.9% vs 1.4%",
    "recomputed": "6.9% vs 1.4%",
@@ -415,7 +442,7 @@
    "script": "11_scheme_sku"
   },
   {
-   "slides": "10",
+   "slides": "Discovery note",
    "number": "Upside: FOC on DROP SKUs",
    "shown": "₹3.94 cr",
    "recomputed": "₹3.94 cr",
@@ -424,7 +451,7 @@
    "script": "12_modules"
   },
   {
-   "slides": "10",
+   "slides": "11",
    "number": "North unsupplied, Apr–Sep; 50%",
    "shown": "₹10.77 cr; ₹5.39 cr",
    "recomputed": "₹10.77 cr; ₹5.39 cr",
@@ -433,7 +460,7 @@
    "script": "08_rebalance"
   },
   {
-   "slides": "10",
+   "slides": "11",
    "number": "Coverable from surplus; Lucknow; Gurugram",
    "shown": "₹2.60 cr; ₹2.32 cr; ₹0.28 cr",
    "recomputed": "₹2.60 cr; ₹2.32 cr; ₹0.28 cr",
@@ -442,7 +469,7 @@
    "script": "08_rebalance"
   },
   {
-   "slides": "10 notes, 12",
+   "slides": "9, 11",
    "number": "Sales protected if 10 / 25 / 75 / 100% is real",
    "shown": "₹2.01 / 4.11 / 5.93 / 6.38 cr",
    "recomputed": "₹2.01 / 4.11 / 5.93 / 6.38 cr",
@@ -451,7 +478,7 @@
    "script": "08_rebalance"
   },
   {
-   "slides": "10",
+   "slides": "11",
    "number": "Free goods; % of sales; quarters over cap",
    "shown": "₹6.63 cr; 3.29%; 3 of 4",
    "recomputed": "₹6.63 cr; 3.29%; 3 of 4",
@@ -460,7 +487,7 @@
    "script": "07_sizing"
   },
   {
-   "slides": "10",
+   "slides": "9",
    "number": "Expiry % after levers; gap to 1%",
    "shown": "2.21%; ₹2.43 cr",
    "recomputed": "2.21%; ₹2.43 cr",
@@ -469,7 +496,7 @@
    "script": "19_evidence_map"
   },
   {
-   "slides": "9",
+   "slides": "7",
    "number": "Check set; routed to a person",
    "shown": "20 / 20; 5",
    "recomputed": "20 / 20; 5",
@@ -478,7 +505,7 @@
    "script": "checks/run_checks"
   },
   {
-   "slides": "9",
+   "slides": "Discovery note",
    "number": "Automated tests",
    "shown": "67",
    "recomputed": "67",
@@ -487,7 +514,43 @@
    "script": "pytest"
   },
   {
-   "slides": "9",
+   "slides": "7",
+   "number": "Check set: right / to a person / wrong",
+   "shown": "15 / 5 / 0",
+   "recomputed": "15 / 5 / 0",
+   "ok": true,
+   "source": "checks/check_results.csv",
+   "script": "checks/run_checks"
+  },
+  {
+   "slides": "7",
+   "number": "EML-001 decision; value",
+   "shown": "APPROVE; ₹5,749",
+   "recomputed": "APPROVE; ₹5,749",
+   "ok": true,
+   "source": "check_set C01; batch_master PTS",
+   "script": "tests"
+  },
+  {
+   "slides": "8",
+   "number": "Cost per request; tokens per email",
+   "shown": "₹0.03; 1,730",
+   "recomputed": "₹0.03; 1,730",
+   "ok": true,
+   "source": "live run 29-Nov-26; FBIL rate 19-Nov-26",
+   "script": "checks/live_cost"
+  },
+  {
+   "slides": "8",
+   "number": "Cost a month at 375 claims",
+   "shown": "₹11",
+   "recomputed": "₹11",
+   "ok": true,
+   "source": "live run × interview volume",
+   "script": "checks/live_cost"
+  },
+  {
+   "slides": "7 notes",
    "number": "EML-017 claimed vs invoiced",
    "shown": "705 vs 441",
    "recomputed": "705 vs 441",
@@ -496,7 +559,7 @@
    "script": "tests"
   },
   {
-   "slides": "9",
+   "slides": "Discovery note",
    "number": "Neha's duplicate, packs",
    "shown": "272",
    "recomputed": "272",

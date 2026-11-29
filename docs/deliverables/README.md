@@ -8,7 +8,7 @@ Live pilot: https://sankalp-pilot-five.vercel.app
 | 2 | Architecture note (2 pages) | `02_Architecture_Note.docx` / `.pdf` |
 | 3 | Repository | this private repository |
 | 4 | Deployed pilot | the live URL above |
-| 5 | Deck (12 slides, demo on slide 9) | `04_SteerCo_Deck.pptx` / `.pdf` |
+| 5 | Deck (12 slides in the FDE Academy template, demo on slide 7) | `04_SteerCo_Deck.pptx` / `.pdf` |
 
 Supporting: `00_Project_Plan`, `PROJECT_PLAN.md`, `03_SRS_Traceability_Test_Report`, `05_Deployment_Runbook`,
 `06_Research_Notes.md`, `07_Evidence_Appendix` (every slide number mapped to its source), `08_Before_After_Report`, `voice/` (transcripts and translations), `charts/`, and `build/` (regenerates the documents).
